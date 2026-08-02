@@ -1,0 +1,24 @@
+{
+    "manifest_version": 3,
+    "name": "Crimson Tabs",
+    "version": "0.1.0",
+    "description": "A vertical tab manager for Opera GX.",
+    "permissions": [
+        "tabs",
+		"storage"
+    ],
+    "background": {
+        "service_worker": "background.js"
+    },
+	"action": {
+        "default_title": "Crimson Tabs"
+    },
+    "sidebar_action": {
+		"default_title": "Crimson Tabs",
+        "default_panel": "sidebar.html",
+		"default_icon": {
+			"19": "icons/icon19.png",
+			"38": "icons/icon38.png"
+		}
+    }
+}
