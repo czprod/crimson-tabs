@@ -112,4 +112,4 @@ It is not affiliated with, endorsed by, or sponsored by Opera Software or Opera 
 
 Released under the GNU General Public License v3.0.
 
-See `LICENSE.md`.
+See `LICENSE`.
