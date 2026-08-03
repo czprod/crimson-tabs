@@ -162,6 +162,18 @@ function addTabItem(parent, tab) {
             index: target.index
         });
     });
+	item.addEventListener("mousedown", async event => {
+		if (event.button !== 1) {
+			return;
+		}
+		event.preventDefault();
+		event.stopPropagation();
+		try {
+			await chrome.tabs.remove(tab.id);
+		} catch (err) {
+			console.error(err);
+		}
+	});
     parent.appendChild(item);
 }
 

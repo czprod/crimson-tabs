@@ -68,6 +68,13 @@ body {
         var(--text-muted);
 }
 
+#appContainer {
+	padding: 8px;
+	box-sizing: border-box;
+	overflow-y: auto;
+	scrollbar-gutter: stable;
+}
+
 #toolbar {
     position: sticky;
     top: 0;
@@ -98,6 +105,12 @@ body {
 
 #search::placeholder {
 	color: var(--text-muted);
+}
+
+#tabs {
+	display: flex;
+	flex-direction: column;
+	gap: 8px;
 }
 
 button {
@@ -218,6 +231,7 @@ button:active {
         rgba(220,20,60,0.25);
     border-left:
         3px solid var(--accent);
+	font-weight: 600;
 }
 
 .favicon {
